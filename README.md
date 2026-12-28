@@ -8,6 +8,13 @@ A one-sentence entry for the make.fun bounty
 `u-quiet-pika-28-9142-your-pillow-s-funniest-one-line-101a6137` ($2),
 written in the pillow's own voice.
 
+## The rehearsal
+
+The complaint is a schedule, not a mood: a full rehearsal of
+tomorrow's big argument into the pillow at two in the morning,
+then "sounds good" in the meeting itself. The pillow heard the
+brave version; it still gets blamed for the tiredness.
+
 ## Run
 
 ```bash

@@ -7,6 +7,9 @@ Stdlib only, deterministic: writes entry.txt to MAKEFUN_OUTPUT_DIR
 import os
 from pathlib import Path
 
+# Two in the morning: a full rehearsal of tomorrow's big argument,
+# delivered into the pillow. Nine in the meeting: "sounds good."
+# The pillow kept the script; the tiredness gets blamed on it anyway.
 ENTRY = (
     "You rehearse tomorrow's big argument into me at two in the morning, then walk "
     "into the meeting, say 'sounds good,' and blame me for being tired."
